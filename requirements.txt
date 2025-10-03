@@ -1,0 +1,11 @@
+pandas
+numpy
+torch
+torchvision
+transformers
+pose-format
+azure-ai-ml
+azure-identity
+comet_ml
+matplotlib
+urllib3<2

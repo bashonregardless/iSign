@@ -1,0 +1,30 @@
+Python cache files
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+Virtual environment
+.venv/
+venv/
+env/
+
+IDE and editor folders
+.vscode/
+.idea/
+
+OS-specific files
+.DS_Store
+Thumbs.db
+
+Output directories
+outputs/
+*.png
+*.jpg
+
+Secrets and local configurations
+.env
+config.json
+*.pem
+*.key
+.comet.config
